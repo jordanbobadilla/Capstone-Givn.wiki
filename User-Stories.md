@@ -1,5 +1,3 @@
-## User Stories
-
 ### The User should be able to Login or Sign Up
 > 1. When user enters the homepage, user has an option to Sign Up or Login.
 > 2. If the user is signing up, the user has the option to either sign up my email, or sign up by facebook or google (if applicable)
