@@ -1,4 +1,4 @@
-# Problem: Food waste, electronic waste, and textile waste have been the main problem in our world. 
+# Food waste, electronic waste, and textile waste have been the main problem in our world. 
 **Food Waste:** When food waste ends up in landfills, it decomposes anaerobically and releases methane emissions, a greenhouse gas that is 28 times more potent than carbon dioxide over a 100 year period and 84 times more on a 20-year scale.  
 
 **Electronic Waste:** When electronic waste ends up in landfills this can cause serious environmental problems of containing toxic chemicals such as lead, mercury, and arsenic that pollute our soil and water and disrupt our ecosystem and our health.
