@@ -1,6 +1,6 @@
-( we will be using firebase for to keep track of users, emails and passwords. We will also use a local table for users for a few optional fields)
+## USERS:
 
-USERS:
+( we will be using firebase for to keep track of users, emails and passwords. We will also use a local table for users for a few optional fields)
 
 | Column Name  | Datatype | Constraints | 
 | ------------- | ------------- | ------------- |
@@ -10,7 +10,7 @@ USERS:
 | score | INT | not null |
 
 
-ITEMS:
+## ITEMS:
 
 | Column Name  | Datatype | Constraints | 
 | ------------- | ------------- | ------------- |
@@ -23,7 +23,7 @@ ITEMS:
 | expiration | INT | not null default 0 |
 | giver_id  | INT  | f_key: ref (users.id) |
 
-TRANSACTIONS:
+## TRANSACTIONS:
 
 | Column Name  | Datatype | Constraints | 
 | ------------- | ------------- | ------------- |
@@ -32,20 +32,20 @@ TRANSACTIONS:
 | giver_id | INT | f_key: ref (users.id) |
 | item_id  | INT  | f_key: ref (items.id) |
 
-CATEGORIES:
+## CATEGORIES:
 | Column Name  | Datatype | Constraints | 
 | ------------- | ------------- | ------------- |
 | name | VARCHAR(30) | not null |
 | points | INT | not null |
 
-CATEGORY_ITEMS:
+## CATEGORY_ITEMS:
 | Column Name  | Datatype | Constraints | 
 | ------------- | ------------- | ------------- |
 | category_id | INT | f_key: ref (category.id) |
 | item_id | INT | f_key: ref (item.id) | 
 
 
-PHOTOS:
+## PHOTOS:
  
 | Column Name  | Datatype | Constraints | 
 | ------------- | ------------- | ------------- |
